@@ -32,6 +32,26 @@
 
 <hr>
 
+---
+
+## ⏱️ My Coding Statistics
+
+<p align="center">
+  <img src="https://hackatime.hackclub.com/api/v1/badge/82227/repo/rksinhadev/daily-coding" alt="Coding Time" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=82227&api_domain=hackatime.hackclub.com&theme=github_dark" alt="Hackatime Stats" />
+</p>
+
+## 🔥 Coding Activity
+
+<p align="center">
+  <img src="https://heatmap.shymike.dev/?id=82227&timezone=Asia/Kolkata" alt="Coding Activity" />
+</p>
+
+---
+<hr>
 # 📊 GitHub Stats:
 <div>
 <div align="center">  
